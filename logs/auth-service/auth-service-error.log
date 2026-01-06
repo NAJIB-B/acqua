@@ -1,0 +1,85 @@
+2025-10-24 11:58:19.295 | ERROR    | [AUTH-SERVICE] | controllers.user_controller:create_user:408 - Error creating user: 'createddate' is an invalid keyword argument for Users
+2025-10-24 11:58:33.106 | ERROR    | [AUTH-SERVICE] | routers.tenant_router:create_tenant:99 - Error creating tenant: 'NoneType' object has no attribute 'id'
+2025-10-24 12:25:01.386 | ERROR    | [AUTH-SERVICE] | routers.user_router:get_users:72 - Error getting users for tenant 'c99cbae6-1b0e-40cb-bdf1-1f44d4490542': 'Users' object has no attribute 'createddate'
+2025-10-27 09:01:53.275 | ERROR    | [AUTH-SERVICE] | main:lifespan:24 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:03:22.101 | ERROR    | [AUTH-SERVICE] | main:lifespan:24 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-10-30 11:57:43.615 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-10-30 11:58:05.435 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-11-01 16:11:24.438 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: (sqlalchemy.dialects.postgresql.asyncpg.Error) <class 'asyncpg.exceptions.InvalidSchemaNameError'>: schema "kontratar_global" does not exist
+[SQL: 
+CREATE TABLE kontratar_global.countries (
+	id SERIAL NOT NULL, 
+	name VARCHAR NOT NULL, 
+	iso3 VARCHAR(3), 
+	iso2 VARCHAR(2), 
+	"numericCode" VARCHAR(3), 
+	"phoneCode" VARCHAR, 
+	capital VARCHAR, 
+	currency VARCHAR, 
+	"currencyName" VARCHAR, 
+	"currencySymbol" VARCHAR, 
+	tld VARCHAR, 
+	native VARCHAR, 
+	region VARCHAR, 
+	subregion VARCHAR, 
+	latitude NUMERIC, 
+	longitude NUMERIC, 
+	emoji VARCHAR, 
+	"emojiU" VARCHAR, 
+	timezones JSONB, 
+	translations JSONB, 
+	"wikiDataId" VARCHAR, 
+	"createdAt" TIMESTAMP WITH TIME ZONE, 
+	"updatedAt" TIMESTAMP WITH TIME ZONE, 
+	"regionId" INTEGER, 
+	"subregionId" INTEGER, 
+	PRIMARY KEY (id)
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/dbapi)
+2025-11-01 16:12:29.507 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: (sqlalchemy.dialects.postgresql.asyncpg.Error) <class 'asyncpg.exceptions.InvalidSchemaNameError'>: schema "kontratar_global" does not exist
+[SQL: 
+CREATE TABLE kontratar_global.countries (
+	id SERIAL NOT NULL, 
+	name VARCHAR NOT NULL, 
+	iso3 VARCHAR(3), 
+	iso2 VARCHAR(2), 
+	"numericCode" VARCHAR(3), 
+	"phoneCode" VARCHAR, 
+	capital VARCHAR, 
+	currency VARCHAR, 
+	"currencyName" VARCHAR, 
+	"currencySymbol" VARCHAR, 
+	tld VARCHAR, 
+	native VARCHAR, 
+	region VARCHAR, 
+	subregion VARCHAR, 
+	latitude NUMERIC, 
+	longitude NUMERIC, 
+	emoji VARCHAR, 
+	"emojiU" VARCHAR, 
+	timezones JSONB, 
+	translations JSONB, 
+	"wikiDataId" VARCHAR, 
+	"createdAt" TIMESTAMP WITH TIME ZONE, 
+	"updatedAt" TIMESTAMP WITH TIME ZONE, 
+	"regionId" INTEGER, 
+	"subregionId" INTEGER, 
+	PRIMARY KEY (id)
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/dbapi)
+2025-11-01 16:24:20.409 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-11-01 16:24:32.486 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-11-01 16:25:20.016 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-11-01 16:57:58.821 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-11-01 16:58:29.877 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-11-04 21:14:43.103 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 21:15:50.051 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 21:20:44.723 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 21:44:34.954 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 21:45:18.289 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 22:00:07.382 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 22:34:36.092 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution

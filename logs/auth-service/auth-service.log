@@ -1,0 +1,649 @@
+2025-10-24 11:36:58.791 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 11:36:58.791 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 11:36:58.791 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 11:36:59.841 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 11:36:59.842 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 11:36:59.842 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 11:36:59.981 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 11:36:59.981 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 11:36:59.981 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 11:37:26.835 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 11:37:43.623 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-24 11:47:20.534 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 11:47:20.534 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 11:47:20.534 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 11:47:21.502 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 11:47:21.502 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 11:47:21.502 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 11:47:21.584 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 11:47:21.585 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 11:47:21.585 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 11:47:37.029 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 11:49:28.503 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-24 11:49:29.662 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 11:49:29.662 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 11:49:29.662 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 11:49:29.752 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 11:49:29.752 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 11:49:29.752 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 11:49:52.123 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 11:49:57.012 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-24 11:51:30.054 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 11:51:30.054 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 11:51:30.054 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 11:51:30.985 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 11:51:30.986 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 11:51:30.986 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 11:51:31.064 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 11:51:31.064 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 11:51:31.064 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 11:51:46.783 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 11:58:18.770 | INFO     | [AUTH-SERVICE] | controllers.tenant_controller:create_tenant:134 - Created new tenant f6525721-2880-401a-a368-5ea99dd676f8
+2025-10-24 11:58:19.295 | ERROR    | [AUTH-SERVICE] | controllers.user_controller:create_user:408 - Error creating user: 'createddate' is an invalid keyword argument for Users
+2025-10-24 11:58:21.227 | INFO     | [AUTH-SERVICE] | controllers.role_controller:create_roles_bulk:115 - Created 4 roles for tenant f6525721-2880-401a-a368-5ea99dd676f8
+2025-10-24 11:58:21.227 | INFO     | [AUTH-SERVICE] | routers.tenant_router:create_tenant:70 - Returning System Administrator role with ID: 1
+2025-10-24 11:58:21.842 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:256 - Starting to assign privileges to all roles...
+2025-10-24 11:58:21.843 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:267 - Processing 'System Administrator' with 15 privileges...
+2025-10-24 11:58:26.244 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:267 - Processing 'HR' with 12 privileges...
+2025-10-24 11:58:29.376 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:267 - Processing 'Recruiter' with 7 privileges...
+2025-10-24 11:58:31.159 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:267 - Processing 'Evaluator' with 5 privileges...
+2025-10-24 11:58:33.106 | SUCCESS  | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:300 - Successfully assigned 39 privileges.
+2025-10-24 11:58:33.106 | ERROR    | [AUTH-SERVICE] | routers.tenant_router:create_tenant:99 - Error creating tenant: 'NoneType' object has no attribute 'id'
+2025-10-24 12:00:25.540 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-24 12:00:26.652 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:00:26.652 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:00:26.652 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:00:26.735 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:00:26.735 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:00:26.735 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:00:43.399 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 12:00:44.413 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:00:44.413 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:00:44.413 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:00:44.508 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:00:44.508 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:00:44.508 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:01:00.969 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 12:03:46.550 | INFO     | [AUTH-SERVICE] | controllers.tenant_controller:create_tenant:134 - Created new tenant c6125269-1dc7-40b4-93b6-e29be8994a38
+2025-10-24 12:03:47.946 | INFO     | [AUTH-SERVICE] | controllers.user_controller:create_notification_preference:489 - Created new notification preference for user 1
+2025-10-24 12:03:47.946 | INFO     | [AUTH-SERVICE] | controllers.user_controller:create_user:400 - Created new user 1
+2025-10-24 12:03:49.576 | INFO     | [AUTH-SERVICE] | controllers.role_controller:create_roles_bulk:115 - Created 4 roles for tenant c6125269-1dc7-40b4-93b6-e29be8994a38
+2025-10-24 12:03:49.577 | INFO     | [AUTH-SERVICE] | routers.tenant_router:create_tenant:70 - Returning System Administrator role with ID: 5
+2025-10-24 12:03:50.071 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:256 - Starting to assign privileges to all roles...
+2025-10-24 12:03:50.072 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:267 - Processing 'System Administrator' with 15 privileges...
+2025-10-24 12:04:02.935 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:267 - Processing 'HR' with 12 privileges...
+2025-10-24 12:04:16.964 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:267 - Processing 'Recruiter' with 7 privileges...
+2025-10-24 12:04:19.695 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:267 - Processing 'Evaluator' with 5 privileges...
+2025-10-24 12:04:22.494 | SUCCESS  | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:300 - Successfully assigned 39 privileges.
+2025-10-24 12:04:24.029 | INFO     | [AUTH-SERVICE] | controllers.user_controller:assign_a_role:625 - Assigned role 5 to user 1
+2025-10-24 12:04:24.335 | INFO     | [AUTH-SERVICE] | routers.tenant_router:create_tenant:93 - Tenant created: c6125269-1dc7-40b4-93b6-e29be8994a38 by system
+2025-10-24 12:05:21.577 | INFO     | [AUTH-SERVICE] | controllers.audit_controller:log_action:46 - Audit log created: LOGIN_SUCCESS on AUTH by user 1
+2025-10-24 12:05:21.578 | INFO     | [AUTH-SERVICE] | services.auth_service:authenticate_user:105 - User 1 logged in successfully
+2025-10-24 12:08:45.951 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-24 12:08:46.882 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:08:46.882 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:08:46.882 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:08:46.960 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:08:46.961 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:08:46.961 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:09:16.178 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 12:11:39.778 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-24 12:11:40.791 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:11:40.791 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:11:40.791 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:11:40.868 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:11:40.868 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:11:40.868 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:11:59.093 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 12:12:33.295 | INFO     | [AUTH-SERVICE] | dependencies:get_current_user:26 - user: <models.models.Users object at 0x7072faf9ff40>
+2025-10-24 12:12:33.296 | INFO     | [AUTH-SERVICE] | dependencies:get_current_user:38 - in user active block, request_path: /auth/tenants/c6125269-1dc7-40b4-93b6-e29be8994a38
+2025-10-24 12:14:33.331 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-24 12:14:34.395 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:14:34.395 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:14:34.395 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:14:34.477 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:14:34.477 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:14:34.478 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:14:52.660 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 12:15:36.177 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-24 12:15:37.217 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:15:37.217 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:15:37.217 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:15:37.305 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:15:37.305 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:15:37.305 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:15:53.745 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 12:16:54.946 | INFO     | [AUTH-SERVICE] | controllers.tenant_controller:create_tenant:134 - Created new tenant c99cbae6-1b0e-40cb-bdf1-1f44d4490542
+2025-10-24 12:16:56.305 | INFO     | [AUTH-SERVICE] | controllers.user_controller:create_notification_preference:491 - Created new notification preference for user 2
+2025-10-24 12:16:56.305 | INFO     | [AUTH-SERVICE] | controllers.user_controller:create_user:402 - Created new user 2
+2025-10-24 12:16:57.898 | INFO     | [AUTH-SERVICE] | controllers.role_controller:create_roles_bulk:115 - Created 4 roles for tenant c99cbae6-1b0e-40cb-bdf1-1f44d4490542
+2025-10-24 12:16:57.898 | INFO     | [AUTH-SERVICE] | routers.tenant_router:create_tenant:71 - Returning System Administrator role with ID: 9
+2025-10-24 12:16:58.410 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:256 - Starting to assign privileges to all roles...
+2025-10-24 12:16:58.410 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:267 - Processing 'System Administrator' with 15 privileges...
+2025-10-24 12:17:02.710 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:267 - Processing 'HR' with 12 privileges...
+2025-10-24 12:17:05.883 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:267 - Processing 'Recruiter' with 7 privileges...
+2025-10-24 12:17:07.617 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:267 - Processing 'Evaluator' with 5 privileges...
+2025-10-24 12:17:09.383 | SUCCESS  | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:300 - Successfully assigned 39 privileges.
+2025-10-24 12:17:10.391 | INFO     | [AUTH-SERVICE] | controllers.user_controller:assign_a_role:627 - Assigned role 9 to user 2
+2025-10-24 12:17:10.696 | INFO     | [AUTH-SERVICE] | routers.tenant_router:create_tenant:94 - Tenant created: c99cbae6-1b0e-40cb-bdf1-1f44d4490542 by system
+2025-10-24 12:17:35.244 | INFO     | [AUTH-SERVICE] | controllers.audit_controller:log_action:46 - Audit log created: LOGIN_SUCCESS on AUTH by user 2
+2025-10-24 12:17:35.244 | INFO     | [AUTH-SERVICE] | services.auth_service:authenticate_user:105 - User 2 logged in successfully
+2025-10-24 12:17:49.495 | INFO     | [AUTH-SERVICE] | dependencies:get_current_user:26 - user: <models.models.Users object at 0x710dfcd7e8c0>
+2025-10-24 12:17:57.492 | INFO     | [AUTH-SERVICE] | dependencies:get_current_user:26 - user: <models.models.Users object at 0x710dfcdd5510>
+2025-10-24 12:18:19.212 | INFO     | [AUTH-SERVICE] | dependencies:get_current_user:26 - user: <models.models.Users object at 0x710dfcdd5b70>
+2025-10-24 12:20:19.421 | INFO     | [AUTH-SERVICE] | dependencies:get_current_user:26 - user: <models.models.Users object at 0x710dfcdd6b90>
+2025-10-24 12:20:21.353 | INFO     | [AUTH-SERVICE] | controllers.tenant_controller:update_tenant:162 - Updated tenant c99cbae6-1b0e-40cb-bdf1-1f44d4490542
+2025-10-24 12:20:21.672 | INFO     | [AUTH-SERVICE] | routers.tenant_router:update_tenant:189 - Tenant updated: c99cbae6-1b0e-40cb-bdf1-1f44d4490542 by john.smith@acme.com
+2025-10-24 12:21:34.377 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-24 12:21:35.437 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:21:35.437 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:21:35.437 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:21:35.523 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:21:35.523 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:21:35.523 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:21:52.496 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 12:22:06.697 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-24 12:22:07.649 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:22:07.649 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:22:07.649 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:22:07.731 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:22:07.731 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:22:07.731 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:22:24.000 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 12:22:25.000 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:22:25.000 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:22:25.000 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:22:25.081 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:22:25.082 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:22:25.082 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:22:46.995 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 12:24:58.664 | INFO     | [AUTH-SERVICE] | dependencies:get_current_user:26 - user: <models.models.Users object at 0x79243f3f4040>
+2025-10-24 12:25:01.386 | ERROR    | [AUTH-SERVICE] | routers.user_router:get_users:72 - Error getting users for tenant 'c99cbae6-1b0e-40cb-bdf1-1f44d4490542': 'Users' object has no attribute 'createddate'
+2025-10-24 12:28:59.219 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-24 12:29:00.339 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:29:00.340 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:29:00.340 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:29:00.438 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:29:00.438 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:29:00.438 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:29:25.414 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 12:29:26.709 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:29:26.709 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:29:26.709 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:29:26.797 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:29:26.797 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:29:26.797 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:29:41.853 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 12:29:44.584 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-24 12:29:45.795 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:29:45.796 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:29:45.796 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:29:45.903 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-24 12:29:45.904 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-24 12:29:45.904 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-24 12:30:03.139 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-24 12:33:07.830 | INFO     | [AUTH-SERVICE] | dependencies:get_current_user:26 - user: <models.models.Users object at 0x7911081aecb0>
+2025-10-24 12:37:41.816 | INFO     | [AUTH-SERVICE] | dependencies:get_current_user:26 - user: <models.models.Users object at 0x7911081e7c70>
+2025-10-24 12:37:50.149 | INFO     | [AUTH-SERVICE] | controllers.user_controller:update_profile_pic:655 - User 2 profile picture data updated. Content-Type: image/svg+xml
+2025-10-24 12:37:50.761 | INFO     | [AUTH-SERVICE] | routers.user_router:update_profile_picture:154 - Profile picture updated successfully for user john.smith@acme.com
+2025-10-24 12:39:00.493 | INFO     | [AUTH-SERVICE] | dependencies:get_current_user:26 - user: <models.models.Users object at 0x7911081e7fd0>
+2025-10-24 12:39:01.521 | INFO     | [AUTH-SERVICE] | routers.user_router:get_profile_picture:93 - Attempting to retrieve profile picture data for user 2
+2025-10-24 12:41:49.372 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-27 09:01:32.209 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-27 09:01:32.210 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-27 09:01:32.210 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-27 09:01:33.098 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-27 09:01:33.099 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-27 09:01:33.099 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-27 09:01:33.207 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-27 09:01:33.207 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-27 09:01:33.207 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-27 09:01:53.275 | ERROR    | [AUTH-SERVICE] | main:lifespan:24 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:03:01.042 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-27 09:03:01.043 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-27 09:03:01.043 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-27 09:03:01.963 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-27 09:03:01.963 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-27 09:03:01.964 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-27 09:03:02.042 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-27 09:03:02.042 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-27 09:03:02.042 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-27 09:03:22.101 | ERROR    | [AUTH-SERVICE] | main:lifespan:24 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:57:32.254 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-27 09:57:32.254 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-27 09:57:32.254 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-27 09:57:33.201 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-27 09:57:33.201 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-27 09:57:33.201 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-27 09:57:33.278 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-27 09:57:33.278 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend/AUTH_SERVICE/logs/auth-service
+2025-10-27 09:57:33.278 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-27 09:57:52.981 | INFO     | [AUTH-SERVICE] | main:lifespan:22 - Database initialized successfully
+2025-10-27 09:58:40.507 | INFO     | [AUTH-SERVICE] | controllers.audit_controller:log_action:46 - Audit log created: LOGIN_SUCCESS on AUTH by user 2
+2025-10-27 09:58:40.508 | INFO     | [AUTH-SERVICE] | services.auth_service:authenticate_user:105 - User 2 logged in successfully
+2025-10-27 09:59:30.666 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - 🔌 Database connections gracefully closed
+2025-10-29 16:34:39.591 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-29 16:34:39.592 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-10-29 16:34:39.592 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-29 16:34:40.639 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-29 16:34:40.640 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-10-29 16:34:40.640 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-29 16:34:40.750 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-29 16:34:40.750 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-10-29 16:34:40.750 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-29 16:35:06.746 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - Database initialized successfully
+2025-10-29 16:35:21.363 | INFO     | [AUTH-SERVICE] | main:lifespan:42 - 🔌 Database connections gracefully closed
+2025-10-30 11:54:25.285 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-30 11:54:25.286 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-10-30 11:54:25.286 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-30 11:54:26.352 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-30 11:54:26.352 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-10-30 11:54:26.352 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-30 11:54:26.481 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-30 11:54:26.481 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-10-30 11:54:26.481 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-30 11:55:01.434 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - Database initialized successfully
+2025-10-30 11:55:59.745 | INFO     | [AUTH-SERVICE] | controllers.tenant_controller:create_tenant:134 - Created new tenant f792e508-6418-4daa-b4f3-bfd31d2a93c7
+2025-10-30 11:56:02.068 | INFO     | [AUTH-SERVICE] | controllers.user_controller:create_notification_preference:491 - Created new notification preference for user 1
+2025-10-30 11:56:02.068 | INFO     | [AUTH-SERVICE] | controllers.user_controller:create_user:402 - Created new user 1
+2025-10-30 11:56:06.017 | INFO     | [AUTH-SERVICE] | controllers.role_controller:create_roles_bulk:115 - Created 4 roles for tenant f792e508-6418-4daa-b4f3-bfd31d2a93c7
+2025-10-30 11:56:06.018 | INFO     | [AUTH-SERVICE] | routers.tenant_router:create_tenant:71 - Returning System Administrator role with ID: 13
+2025-10-30 11:56:07.678 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:195 - Starting to assign privileges to all roles...
+2025-10-30 11:56:07.679 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:206 - Processing 'System Administrator' with 15 privileges...
+2025-10-30 11:56:17.801 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:206 - Processing 'HR' with 12 privileges...
+2025-10-30 11:56:24.062 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:206 - Processing 'Recruiter' with 7 privileges...
+2025-10-30 11:56:28.158 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:206 - Processing 'Evaluator' with 5 privileges...
+2025-10-30 11:56:32.162 | SUCCESS  | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:239 - Successfully assigned 39 privileges.
+2025-10-30 11:56:34.567 | INFO     | [AUTH-SERVICE] | controllers.user_controller:assign_a_role:627 - Assigned role 13 to user 1
+2025-10-30 11:56:35.326 | INFO     | [AUTH-SERVICE] | routers.tenant_router:create_tenant:94 - Tenant created: f792e508-6418-4daa-b4f3-bfd31d2a93c7 by system
+2025-10-30 11:57:43.614 | WARNING  | [AUTH-SERVICE] | services.auth_service:authenticate_user:29 - Login attempt with invalid email: john.smith@techcorp.com
+2025-10-30 11:57:43.615 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-10-30 11:58:05.435 | WARNING  | [AUTH-SERVICE] | services.auth_service:authenticate_user:29 - Login attempt with invalid email: john.smith@techcorp.com
+2025-10-30 11:58:05.435 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-10-30 11:59:52.802 | INFO     | [AUTH-SERVICE] | controllers.audit_controller:log_action:46 - Audit log created: LOGIN_SUCCESS on AUTH by user 1
+2025-10-30 11:59:52.803 | INFO     | [AUTH-SERVICE] | services.auth_service:authenticate_user:105 - User 1 logged in successfully
+2025-10-30 12:11:02.657 | INFO     | [AUTH-SERVICE] | main:lifespan:42 - 🔌 Database connections gracefully closed
+2025-10-30 13:51:03.480 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-30 13:51:03.480 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-10-30 13:51:03.480 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-30 13:51:04.525 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-30 13:51:04.526 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-10-30 13:51:04.526 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-30 13:51:04.608 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-10-30 13:51:04.608 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-10-30 13:51:04.608 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-10-30 13:51:34.400 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - Database initialized successfully
+2025-10-30 13:52:01.712 | INFO     | [AUTH-SERVICE] | controllers.audit_controller:log_action:46 - Audit log created: LOGIN_SUCCESS on AUTH by user 1
+2025-10-30 13:52:01.713 | INFO     | [AUTH-SERVICE] | services.auth_service:authenticate_user:105 - User 1 logged in successfully
+2025-10-30 13:52:05.248 | INFO     | [AUTH-SERVICE] | main:lifespan:42 - 🔌 Database connections gracefully closed
+2025-11-01 16:11:22.989 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:11:22.989 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:11:22.989 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:11:22.990 | INFO     | [AUTH-SERVICE] | __main__:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:11:24.048 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:11:24.048 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:11:24.048 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:11:24.049 | INFO     | [AUTH-SERVICE] | __mp_main__:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:11:24.158 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:11:24.158 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:11:24.158 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:11:24.159 | INFO     | [AUTH-SERVICE] | main:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:11:24.438 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: (sqlalchemy.dialects.postgresql.asyncpg.Error) <class 'asyncpg.exceptions.InvalidSchemaNameError'>: schema "kontratar_global" does not exist
+[SQL: 
+CREATE TABLE kontratar_global.countries (
+	id SERIAL NOT NULL, 
+	name VARCHAR NOT NULL, 
+	iso3 VARCHAR(3), 
+	iso2 VARCHAR(2), 
+	"numericCode" VARCHAR(3), 
+	"phoneCode" VARCHAR, 
+	capital VARCHAR, 
+	currency VARCHAR, 
+	"currencyName" VARCHAR, 
+	"currencySymbol" VARCHAR, 
+	tld VARCHAR, 
+	native VARCHAR, 
+	region VARCHAR, 
+	subregion VARCHAR, 
+	latitude NUMERIC, 
+	longitude NUMERIC, 
+	emoji VARCHAR, 
+	"emojiU" VARCHAR, 
+	timezones JSONB, 
+	translations JSONB, 
+	"wikiDataId" VARCHAR, 
+	"createdAt" TIMESTAMP WITH TIME ZONE, 
+	"updatedAt" TIMESTAMP WITH TIME ZONE, 
+	"regionId" INTEGER, 
+	"subregionId" INTEGER, 
+	PRIMARY KEY (id)
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/dbapi)
+2025-11-01 16:12:28.184 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:12:28.184 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:12:28.184 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:12:28.184 | INFO     | [AUTH-SERVICE] | __main__:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:12:29.224 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:12:29.224 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:12:29.224 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:12:29.225 | INFO     | [AUTH-SERVICE] | __mp_main__:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:12:29.307 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:12:29.307 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:12:29.307 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:12:29.308 | INFO     | [AUTH-SERVICE] | main:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:12:29.507 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: (sqlalchemy.dialects.postgresql.asyncpg.Error) <class 'asyncpg.exceptions.InvalidSchemaNameError'>: schema "kontratar_global" does not exist
+[SQL: 
+CREATE TABLE kontratar_global.countries (
+	id SERIAL NOT NULL, 
+	name VARCHAR NOT NULL, 
+	iso3 VARCHAR(3), 
+	iso2 VARCHAR(2), 
+	"numericCode" VARCHAR(3), 
+	"phoneCode" VARCHAR, 
+	capital VARCHAR, 
+	currency VARCHAR, 
+	"currencyName" VARCHAR, 
+	"currencySymbol" VARCHAR, 
+	tld VARCHAR, 
+	native VARCHAR, 
+	region VARCHAR, 
+	subregion VARCHAR, 
+	latitude NUMERIC, 
+	longitude NUMERIC, 
+	emoji VARCHAR, 
+	"emojiU" VARCHAR, 
+	timezones JSONB, 
+	translations JSONB, 
+	"wikiDataId" VARCHAR, 
+	"createdAt" TIMESTAMP WITH TIME ZONE, 
+	"updatedAt" TIMESTAMP WITH TIME ZONE, 
+	"regionId" INTEGER, 
+	"subregionId" INTEGER, 
+	PRIMARY KEY (id)
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/dbapi)
+2025-11-01 16:14:28.392 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:14:28.392 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:14:28.392 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:14:28.393 | INFO     | [AUTH-SERVICE] | __mp_main__:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:14:28.462 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:14:28.462 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:14:28.462 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:14:28.463 | INFO     | [AUTH-SERVICE] | main:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:14:28.713 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - Database initialized successfully
+2025-11-01 16:14:49.089 | INFO     | [AUTH-SERVICE] | main:lifespan:42 - 🔌 Database connections gracefully closed
+2025-11-01 16:14:50.456 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:14:50.456 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:14:50.456 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:14:50.457 | INFO     | [AUTH-SERVICE] | __mp_main__:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:14:50.557 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:14:50.557 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:14:50.557 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:14:50.557 | INFO     | [AUTH-SERVICE] | main:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:14:50.631 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - Database initialized successfully
+2025-11-01 16:24:20.409 | WARNING  | [AUTH-SERVICE] | services.auth_service:authenticate_user:29 - Login attempt with invalid email: john.smith@acme.com
+2025-11-01 16:24:20.409 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-11-01 16:24:32.486 | WARNING  | [AUTH-SERVICE] | services.auth_service:authenticate_user:29 - Login attempt with invalid email: john.smith@acme.com
+2025-11-01 16:24:32.486 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-11-01 16:25:20.016 | WARNING  | [AUTH-SERVICE] | services.auth_service:authenticate_user:29 - Login attempt with invalid email: john.smith@acme.com
+2025-11-01 16:25:20.016 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-11-01 16:45:25.851 | INFO     | [AUTH-SERVICE] | main:lifespan:42 - 🔌 Database connections gracefully closed
+2025-11-01 16:57:50.886 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:57:50.886 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:57:50.886 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:57:50.887 | INFO     | [AUTH-SERVICE] | __main__:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:57:52.040 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:57:52.040 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:57:52.040 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:57:52.040 | INFO     | [AUTH-SERVICE] | __mp_main__:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:57:52.120 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-01 16:57:52.121 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-01 16:57:52.121 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-01 16:57:52.121 | INFO     | [AUTH-SERVICE] | main:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-01 16:57:52.186 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - Database initialized successfully
+2025-11-01 16:57:58.821 | WARNING  | [AUTH-SERVICE] | services.auth_service:authenticate_user:29 - Login attempt with invalid email: john.smith@acme.com
+2025-11-01 16:57:58.821 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-11-01 16:58:29.877 | WARNING  | [AUTH-SERVICE] | services.auth_service:authenticate_user:29 - Login attempt with invalid email: john.smith@acme.com
+2025-11-01 16:58:29.877 | ERROR    | [AUTH-SERVICE] | routers.auth_router:login:55 - Login error: 401: Invalid credentials
+2025-11-01 16:59:39.648 | INFO     | [AUTH-SERVICE] | controllers.tenant_controller:create_tenant:134 - Created new tenant 50ab557b-ac7e-4ce0-b937-6bf4a9b55340
+2025-11-01 16:59:39.898 | INFO     | [AUTH-SERVICE] | controllers.user_controller:create_notification_preference:491 - Created new notification preference for user 1
+2025-11-01 16:59:39.899 | INFO     | [AUTH-SERVICE] | controllers.user_controller:create_user:402 - Created new user 1
+2025-11-01 16:59:39.906 | INFO     | [AUTH-SERVICE] | controllers.role_controller:create_roles_bulk:115 - Created 4 roles for tenant 50ab557b-ac7e-4ce0-b937-6bf4a9b55340
+2025-11-01 16:59:39.906 | INFO     | [AUTH-SERVICE] | routers.tenant_router:create_tenant:77 - Returning System Administrator role with ID: 1
+2025-11-01 16:59:39.909 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: VIEW_DASHBOARD
+2025-11-01 16:59:39.912 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: VIEW_REPORTS_AND_ANALYTICS
+2025-11-01 16:59:39.914 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: MANAGE_USERS_AND_ROLES
+2025-11-01 16:59:39.915 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: INVITE_TEAM_MEMBERS
+2025-11-01 16:59:39.917 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: ASSIGN_ROLES
+2025-11-01 16:59:39.919 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: CREATE_INTERVIEW_TEMPLATE
+2025-11-01 16:59:39.920 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: EDIT_INTERVIEW_TEMPLATE
+2025-11-01 16:59:39.922 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: DELETE_INTERVIEW_TEMPLATE
+2025-11-01 16:59:39.924 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: VIEW_ALL_INTERVIEW_TEMPLATES
+2025-11-01 16:59:39.925 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: ASSIGN_EVALUATOR
+2025-11-01 16:59:39.927 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: INITIATE_AI_INTERVIEW
+2025-11-01 16:59:39.928 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: VIEW_AI_INTERVIEW_RESULT
+2025-11-01 16:59:39.929 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: VIEW_HUMAN_EVALUATION_RESULT
+2025-11-01 16:59:39.930 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: SUBMIT_EVALUATION
+2025-11-01 16:59:39.932 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: VIEW_OTHER_EVALUATOR_FEEDBACK
+2025-11-01 16:59:39.934 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: APPROVE_FINAL_ASSESSMENT
+2025-11-01 16:59:39.935 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: SEND_INVITATION_EMAIL
+2025-11-01 16:59:39.936 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: SEND_FEEDBACK_TO_CANDIDATE
+2025-11-01 16:59:39.937 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: ACCESS_NOTIFICATION_SYSTEM
+2025-11-01 16:59:39.939 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: VIEW_SYSTEM_SETTINGS
+2025-11-01 16:59:39.941 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: UPDATE_SYSTEM_SETTINGS
+2025-11-01 16:59:39.942 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: VIEW_AUDIT_LOGS
+2025-11-01 16:59:39.943 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:240 - Created default privilege: MANAGE_TENANTS
+2025-11-01 16:59:39.950 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:244 - Created 23 default privileges
+2025-11-01 16:59:39.952 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:266 - Starting to assign privileges to all roles...
+2025-11-01 16:59:39.952 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:277 - Processing 'System Administrator' with 15 privileges...
+2025-11-01 16:59:39.963 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:277 - Processing 'HR' with 12 privileges...
+2025-11-01 16:59:39.972 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:277 - Processing 'Recruiter' with 7 privileges...
+2025-11-01 16:59:39.977 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:277 - Processing 'Evaluator' with 5 privileges...
+2025-11-01 16:59:39.983 | SUCCESS  | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:310 - Successfully assigned 39 privileges.
+2025-11-01 16:59:39.987 | INFO     | [AUTH-SERVICE] | controllers.user_controller:assign_a_role:627 - Assigned role 1 to user 1
+2025-11-01 16:59:39.988 | INFO     | [AUTH-SERVICE] | routers.tenant_router:create_tenant:103 - Tenant created: 50ab557b-ac7e-4ce0-b937-6bf4a9b55340 by system
+2025-11-01 16:59:50.952 | INFO     | [AUTH-SERVICE] | controllers.audit_controller:log_action:46 - Audit log created: LOGIN_SUCCESS on AUTH by user 1
+2025-11-01 16:59:50.952 | INFO     | [AUTH-SERVICE] | services.auth_service:authenticate_user:105 - User 1 logged in successfully
+2025-11-01 17:22:15.269 | INFO     | [AUTH-SERVICE] | main:lifespan:42 - 🔌 Database connections gracefully closed
+2025-11-02 14:09:13.381 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-02 14:09:13.382 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-02 14:09:13.382 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-02 14:09:13.383 | INFO     | [AUTH-SERVICE] | __main__:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-02 14:09:14.967 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-02 14:09:14.968 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-02 14:09:14.968 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-02 14:09:14.969 | INFO     | [AUTH-SERVICE] | __mp_main__:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-02 14:09:15.151 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-02 14:09:15.151 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-02 14:09:15.152 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-02 14:09:15.152 | INFO     | [AUTH-SERVICE] | main:<module>:61 - CORS origins configured: ['http://localhost:10900']
+2025-11-02 14:09:15.312 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - Database initialized successfully
+2025-11-02 14:10:01.674 | INFO     | [AUTH-SERVICE] | controllers.audit_controller:log_action:46 - Audit log created: LOGIN_SUCCESS on AUTH by user 1
+2025-11-02 14:10:01.675 | INFO     | [AUTH-SERVICE] | services.auth_service:authenticate_user:108 - User 1 logged in successfully
+2025-11-02 14:10:10.184 | INFO     | [AUTH-SERVICE] | main:lifespan:42 - 🔌 Database connections gracefully closed
+2025-11-04 21:14:16.333 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:14:16.334 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:14:16.334 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:14:16.335 | WARNING  | [AUTH-SERVICE] | __main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:14:17.879 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:14:17.879 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:14:17.879 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:14:17.880 | WARNING  | [AUTH-SERVICE] | __mp_main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:14:18.015 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:14:18.015 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:14:18.015 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:14:18.016 | WARNING  | [AUTH-SERVICE] | main:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:14:43.103 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 21:15:23.820 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:15:23.820 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:15:23.820 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:15:23.820 | WARNING  | [AUTH-SERVICE] | __main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:15:24.892 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:15:24.892 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:15:24.892 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:15:24.893 | WARNING  | [AUTH-SERVICE] | __mp_main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:15:24.981 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:15:24.981 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:15:24.981 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:15:24.981 | WARNING  | [AUTH-SERVICE] | main:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:15:50.051 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 21:20:13.510 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:20:13.510 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:20:13.510 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:20:13.511 | WARNING  | [AUTH-SERVICE] | __main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:20:14.567 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:20:14.568 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:20:14.568 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:20:14.568 | WARNING  | [AUTH-SERVICE] | __mp_main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:20:14.651 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:20:14.651 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:20:14.651 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:20:14.652 | WARNING  | [AUTH-SERVICE] | main:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:20:44.723 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 21:27:04.648 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:27:04.648 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:27:04.648 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:27:04.649 | WARNING  | [AUTH-SERVICE] | __main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:27:05.714 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:27:05.714 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:27:05.714 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:27:05.715 | WARNING  | [AUTH-SERVICE] | __mp_main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:27:05.804 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:27:05.804 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:27:05.804 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:27:05.805 | WARNING  | [AUTH-SERVICE] | main:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:27:28.192 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - Database initialized successfully
+2025-11-04 21:27:51.130 | INFO     | [AUTH-SERVICE] | controllers.audit_controller:log_action:46 - Audit log created: LOGIN_SUCCESS on AUTH by user 1
+2025-11-04 21:27:51.130 | INFO     | [AUTH-SERVICE] | services.auth_service:authenticate_user:108 - User 1 logged in successfully
+2025-11-04 21:40:57.002 | INFO     | [AUTH-SERVICE] | main:lifespan:42 - 🔌 Database connections gracefully closed
+2025-11-04 21:44:13.712 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:44:13.712 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:44:13.712 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:44:13.713 | WARNING  | [AUTH-SERVICE] | __main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:44:14.789 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:44:14.790 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:44:14.790 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:44:14.790 | WARNING  | [AUTH-SERVICE] | __mp_main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:44:14.890 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:44:14.890 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:44:14.890 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:44:14.890 | WARNING  | [AUTH-SERVICE] | main:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:44:34.954 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 21:44:57.006 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:44:57.006 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:44:57.006 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:44:57.007 | WARNING  | [AUTH-SERVICE] | __main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:44:58.106 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:44:58.106 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:44:58.107 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:44:58.107 | WARNING  | [AUTH-SERVICE] | __mp_main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:44:58.219 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:44:58.220 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:44:58.220 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:44:58.220 | WARNING  | [AUTH-SERVICE] | main:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:45:18.289 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 21:59:36.155 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:59:36.155 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:59:36.155 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:59:36.155 | WARNING  | [AUTH-SERVICE] | __main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:59:37.224 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:59:37.224 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:59:37.224 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:59:37.224 | WARNING  | [AUTH-SERVICE] | __mp_main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 21:59:37.308 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 21:59:37.308 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 21:59:37.308 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 21:59:37.308 | WARNING  | [AUTH-SERVICE] | main:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 22:00:07.382 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 22:34:04.856 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 22:34:04.856 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 22:34:04.856 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 22:34:04.857 | WARNING  | [AUTH-SERVICE] | __main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 22:34:05.934 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 22:34:05.935 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 22:34:05.935 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 22:34:05.935 | WARNING  | [AUTH-SERVICE] | __mp_main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 22:34:06.018 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 22:34:06.018 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 22:34:06.018 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 22:34:06.019 | WARNING  | [AUTH-SERVICE] | main:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 22:34:36.092 | ERROR    | [AUTH-SERVICE] | main:lifespan:34 - Error during startup: [Errno -3] Temporary failure in name resolution
+2025-11-04 22:40:16.968 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 22:40:16.968 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 22:40:16.968 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 22:40:16.969 | WARNING  | [AUTH-SERVICE] | __main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 22:40:18.094 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 22:40:18.094 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 22:40:18.094 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 22:40:18.095 | WARNING  | [AUTH-SERVICE] | __mp_main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 22:40:18.181 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-04 22:40:18.181 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-04 22:40:18.181 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-04 22:40:18.181 | WARNING  | [AUTH-SERVICE] | main:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-04 22:40:43.814 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - Database initialized successfully
+2025-11-04 22:41:01.804 | INFO     | [AUTH-SERVICE] | controllers.tenant_controller:create_tenant:134 - Created new tenant b756bf3c-d4a8-468d-bd91-af27930c83e0
+2025-11-04 22:41:03.407 | INFO     | [AUTH-SERVICE] | controllers.user_controller:create_notification_preference:491 - Created new notification preference for user 4
+2025-11-04 22:41:03.407 | INFO     | [AUTH-SERVICE] | controllers.user_controller:create_user:402 - Created new user 4
+2025-11-04 22:41:05.541 | INFO     | [AUTH-SERVICE] | controllers.role_controller:create_roles_bulk:115 - Created 4 roles for tenant b756bf3c-d4a8-468d-bd91-af27930c83e0
+2025-11-04 22:41:05.541 | INFO     | [AUTH-SERVICE] | routers.tenant_router:create_tenant:77 - Returning System Administrator role with ID: 25
+2025-11-04 22:41:13.375 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:create_default_privileges:246 - All default privileges already exist
+2025-11-04 22:41:14.296 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:266 - Starting to assign privileges to all roles...
+2025-11-04 22:41:14.297 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:277 - Processing 'System Administrator' with 15 privileges...
+2025-11-04 22:41:19.365 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:277 - Processing 'HR' with 12 privileges...
+2025-11-04 22:41:23.307 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:277 - Processing 'Recruiter' with 7 privileges...
+2025-11-04 22:41:25.457 | INFO     | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:277 - Processing 'Evaluator' with 5 privileges...
+2025-11-04 22:41:27.818 | SUCCESS  | [AUTH-SERVICE] | controllers.privilege_controller:assign_privileges_to_roles:310 - Successfully assigned 39 privileges.
+2025-11-04 22:41:29.042 | INFO     | [AUTH-SERVICE] | controllers.user_controller:assign_a_role:627 - Assigned role 25 to user 4
+2025-11-04 22:41:29.348 | INFO     | [AUTH-SERVICE] | routers.tenant_router:create_tenant:103 - Tenant created: b756bf3c-d4a8-468d-bd91-af27930c83e0 by system
+2025-11-04 22:42:19.320 | INFO     | [AUTH-SERVICE] | controllers.audit_controller:log_action:46 - Audit log created: LOGIN_SUCCESS on AUTH by user 4
+2025-11-04 22:42:19.321 | INFO     | [AUTH-SERVICE] | services.auth_service:authenticate_user:108 - User 4 logged in successfully
+2025-11-04 22:44:13.704 | INFO     | [AUTH-SERVICE] | main:lifespan:42 - 🔌 Database connections gracefully closed
+2025-11-05 11:59:20.522 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-05 11:59:20.523 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-05 11:59:20.523 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-05 11:59:20.523 | WARNING  | [AUTH-SERVICE] | __main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-05 11:59:21.604 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-05 11:59:21.604 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-05 11:59:21.604 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-05 11:59:21.605 | WARNING  | [AUTH-SERVICE] | __mp_main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-05 11:59:21.736 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-05 11:59:21.736 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-05 11:59:21.736 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-05 11:59:21.736 | WARNING  | [AUTH-SERVICE] | main:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-05 11:59:35.641 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - Database initialized successfully
+2025-11-05 12:00:02.266 | INFO     | [AUTH-SERVICE] | controllers.audit_controller:log_action:46 - Audit log created: LOGIN_SUCCESS on AUTH by user 4
+2025-11-05 12:00:02.266 | INFO     | [AUTH-SERVICE] | services.auth_service:authenticate_user:108 - User 4 logged in successfully
+2025-11-05 12:00:34.567 | INFO     | [AUTH-SERVICE] | main:lifespan:42 - 🔌 Database connections gracefully closed
+2025-11-06 11:49:18.287 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-06 11:49:18.288 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-06 11:49:18.288 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-06 11:49:18.289 | WARNING  | [AUTH-SERVICE] | __main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-06 11:49:19.354 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-06 11:49:19.355 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-06 11:49:19.355 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-06 11:49:19.355 | WARNING  | [AUTH-SERVICE] | __mp_main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-06 11:49:19.463 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-06 11:49:19.463 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-06 11:49:19.463 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-06 11:49:19.463 | WARNING  | [AUTH-SERVICE] | main:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-06 11:49:34.253 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - Database initialized successfully
+2025-11-10 10:53:48.953 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-10 10:53:48.953 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-10 10:53:48.954 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-10 10:53:48.954 | WARNING  | [AUTH-SERVICE] | __main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-10 10:53:50.034 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-10 10:53:50.035 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-10 10:53:50.035 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-10 10:53:50.035 | WARNING  | [AUTH-SERVICE] | __mp_main__:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-10 10:53:50.122 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:93 - 🚀 AUTH SERVICE SERVICE STARTING
+2025-11-10 10:53:50.122 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:94 - 📁 Log files location: /home/najib/Documents/credtheon-backend-python/AUTH_SERVICE/logs/auth-service
+2025-11-10 10:53:50.122 | INFO     | [AUTH-SERVICE] | shared_logging:setup_service_logging:95 - 📊 Log level: INFO
+2025-11-10 10:53:50.123 | WARNING  | [AUTH-SERVICE] | main:<module>:63 - No CORS origins configured, using default localhost:10900
+2025-11-10 10:54:08.372 | INFO     | [AUTH-SERVICE] | main:lifespan:32 - Database initialized successfully
+2025-11-10 10:54:21.537 | INFO     | [AUTH-SERVICE] | controllers.audit_controller:log_action:46 - Audit log created: LOGIN_SUCCESS on AUTH by user 4
+2025-11-10 10:54:21.538 | INFO     | [AUTH-SERVICE] | services.auth_service:authenticate_user:108 - User 4 logged in successfully
+2025-11-10 10:54:30.647 | INFO     | [AUTH-SERVICE] | main:lifespan:42 - 🔌 Database connections gracefully closed
